@@ -4,16 +4,16 @@
    images/painting2.jpg ... (jpg, jpeg, png, webp all work).
 ------------------------------------------------------------------- */
 const paintings = [
-  { title: "Painting 1",  details: "Oil on canvas, size, year" },
-  { title: "Painting 2",  details: "Oil on canvas, size, year" },
-  { title: "Painting 3",  details: "Oil on canvas, size, year" },
-  { title: "Painting 4",  details: "Oil on canvas, size, year" },
-  { title: "Painting 5",  details: "Oil on canvas, size, year" },
-  { title: "Painting 6",  details: "Oil on canvas, size, year" },
-  { title: "Painting 7",  details: "Oil on canvas, size, year" },
-  { title: "Painting 8",  details: "Oil on canvas, size, year" },
-  { title: "Painting 9",  details: "Oil on canvas, size, year" },
-  { title: "Painting 10", details: "Oil on canvas, size, year" }
+  { title: "Urja 1",  details: "Oil on canvas " },
+  { title: "Urja 2",  details: "Oil on canvas " },
+  { title: "Urja 3",  details: "Oil on canvas " },
+  { title: "Urja 4",  details: "Oil on canvas " },
+  { title: "Urja 5",  details: "Oil on canvas " },
+  { title: "Urja 6",  details: "Oil on canvas " },
+  { title: "Urja 7",  details: "Oil on canvas " },
+  { title: "Urja 8",  details: "Oil on canvas " },
+  { title: "Urja 9",  details: "Oil on canvas " },
+  { title: "Urja 10", details: "Oil on canvas " }
 ];
 
 // GitHub Pages is case-sensitive, so common variants are tried in turn.
